@@ -12,6 +12,8 @@ shows the translation with its own font, colours and animations. No ROM is inclu
 | Console | Files | Status |
 | --- | --- | --- |
 | Mega Drive / Genesis | `.bin` `.md` `.gen` `.smd` | Supported |
+| Master System | `.sms` | Supported |
+| Game Gear | `.gg` | Supported |
 
 ## Download and play (Windows 10/11)
 
