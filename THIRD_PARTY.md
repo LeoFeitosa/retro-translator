@@ -10,8 +10,8 @@ Mega Drive emulator core, libretro port, commit `f27655b592ef43f317272d79883bcaa
 
 Copyright (c) 1998-2003 Charles MacDonald, (c) 2007-2026 Eke-Eke, some portions copyright Nicola Salmoria and the MAME
 team. Redistributions may not be sold, nor may they be used in a commercial product or activity. The complete source
-code of the modified core is attached to every release as `genesis-plus-gx-source.zip`, with its full license in
-`LICENSE.txt`.
+code of the modified core travels inside `retro-translator.exe` as `genesis-plus-gx-source.zip`, with its full license
+in `LICENSE.txt`: run `retro-translator.exe --third-party-sources` to write it next to the executable.
 
 ## Apertium
 
@@ -19,8 +19,9 @@ Machine translation programs (lttoolbox, apertium, apertium-lex-tools; official 
 <https://apertium.projectjj.com/windows/nightly/>) and the language pairs
 [apertium-en-es](https://github.com/apertium/apertium-en-es), [apertium-fr-es](https://github.com/apertium/apertium-fr-es) and
 [apertium-es-pt](https://github.com/apertium/apertium-es-pt),
-compiled for this package. GNU General Public License (version 2 for the language pairs). The source of the language pairs used is attached to every release as `apertium-pairs-source.zip`; the
-programs' source is at <https://github.com/apertium>.
+compiled for this package. GNU General Public License (version 2 for the language pairs). The source of the language
+pairs used travels inside `retro-translator.exe` as `apertium-pairs-source.zip` (written next to it by
+`retro-translator.exe --third-party-sources`); the programs' source is at <https://github.com/apertium>.
 
 ## Python and libraries
 
@@ -31,7 +32,7 @@ programs' source is at <https://github.com/apertium>.
 
 ## Japanese and Chinese
 
-- Kana to kanji conversion data (`retro_translator/data/kanji/`) from the [Mozc](https://github.com/google/mozc) open-source dictionary
+- Kana to kanji conversion data from the [Mozc](https://github.com/google/mozc) open-source dictionary
   (BSD 3-Clause), which is based on IPAdic (mecab-ipadic-2.7.0; IPAdic license) and the Okinawa dictionary; their
   license texts are in Mozc's `src/data/dictionary_oss/README.txt`.
 - Offline neural translation: [NLLB-200 distilled 600M](https://huggingface.co/facebook/nllb-200-distilled-600M)

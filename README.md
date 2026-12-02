@@ -58,4 +58,4 @@ it, use it in a commercial product or service, redistribute it, or change it, ta
 another work. Its source code and the data it learned are not published. Copyright LeoFeitosa.
 
 The program bundles third-party software, each under its own license: see [THIRD_PARTY.md](THIRD_PARTY.md). The
-sources those licenses require are attached to every release.
+sources those licenses require travel inside the executable (`retro-translator.exe --third-party-sources`).
