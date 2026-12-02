@@ -14,10 +14,13 @@ shows the translation with its own font, colours and animations. No ROM is inclu
 | Mega Drive / Genesis | `.bin` `.md` `.gen` `.smd` | Supported |
 | Master System | `.sms` | Supported |
 | Game Gear | `.gg` | Supported |
+| SG-1000 | `.sg` | Supported |
 
 ## Download and play (Windows 10/11)
 
-1. Open [Releases](https://github.com/LeoFeitosa/retro-translator/releases/latest) and download `retro-translator.exe`.
+1. Open [Releases](https://github.com/LeoFeitosa/retro-translator/releases/latest) and download `retro-translator.exe`
+   (every console), or the one for a single console: `retro-translator-megadrive.exe`, `retro-translator-mastersystem.exe`,
+   `retro-translator-gamegear.exe`, `retro-translator-sg1000.exe`. They are the same program, always the same version.
 2. Open it, pick a game, the language to translate into and the folder for the translated copy.
 
 Download it only from this page: this repository is the only official source, and an executable from anywhere else is

@@ -25,7 +25,7 @@ pairs used travels inside `retro-translator.exe` as `apertium-pairs-source.zip` 
 
 ## Python and libraries
 
-- Python (PSF License), packaged with PyInstaller (GPL with bootloader exception).
+- Python (PSF License), compiled and packaged with Nuitka (Apache License 2.0).
 - NumPy (BSD), Pillow (MIT-CMU), pygame (LGPL 2.1, with SDL 2 under the zlib license).
 - wordfreq (Apache 2.0); its word frequency data is CC BY-SA 4.0, by Robyn Speer and contributors, built from
   sources listed at <https://github.com/rspeer/wordfreq>.
