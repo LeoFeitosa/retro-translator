@@ -13,6 +13,14 @@ team. Redistributions may not be sold, nor may they be used in a commercial prod
 code of the modified core travels inside `retro-translator.exe` as `genesis-plus-gx-source.zip`, with its full license
 in `LICENSE.txt`: run `retro-translator.exe --third-party-sources` to write it next to the executable.
 
+## Yabause
+
+Saturn emulator core, libretro port, commit `8926b0c6c347f8c5c755911ddb0ac695420ffbf8` of
+<https://github.com/libretro/yabause>, with one function added by Retro Translator. GNU General Public License
+version 2. Copyright (c) the Yabause team (see `AUTHORS` in its source). Only in the packages that carry Saturn: the
+complete source code of the modified core travels inside the executable as `yabause-source.zip`
+(`retro-translator.exe --third-party-sources` writes it next to the executable).
+
 ## Apertium
 
 Machine translation programs (lttoolbox, apertium, apertium-lex-tools; official Windows build from

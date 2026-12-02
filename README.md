@@ -15,6 +15,7 @@ shows the translation with its own font, colours and animations. No ROM is inclu
 | Master System | `.sms` | Supported |
 | Game Gear | `.gg` | Supported |
 | SG-1000 | `.sg` | Supported |
+| Saturn | `.chd` `.cue` `.iso` | Partial: games that draw their text as sprites (tested: Shining Force III) |
 
 ## Download and play (Windows 10/11)
 
